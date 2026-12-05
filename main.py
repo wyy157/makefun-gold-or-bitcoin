@@ -8,7 +8,7 @@ character count. Gate: UTF-8 text, 1-140 characters, not only whitespace.
 import os
 
 ENTRY = (
-    "Bitcoin \u2014 fixed 21M supply plus ETF inflows beats gold\u2019s "
+    "Bitcoin \u2014 fixed 21M supply and ETF inflows beat gold\u2019s "
     "central-bank bid, even if a 40% drawdown tests holders first."
 )
 
